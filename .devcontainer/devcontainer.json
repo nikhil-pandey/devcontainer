@@ -29,7 +29,7 @@
     "--privileged",
     "--init"
   ],
-  "overrideCommand": false,
+  "overrideCommand": true,
   "forwardPorts": [
     3000,
     3001,
@@ -73,6 +73,7 @@
     "vscode": {
       "extensions": [
         "astral-sh.ty",
+        "biomejs.biome",
         "charliermarsh.ruff",
         "dbaeumer.vscode-eslint",
         "golang.go",

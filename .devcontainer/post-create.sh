@@ -9,6 +9,7 @@ python3 --version
 uv --version
 bun --version
 pnpm --version
+biome --version || true
 tsgo --version
 wrangler --version
 aspire --version || true

@@ -39,6 +39,7 @@ RUN apt-get update \
         dotnet-sdk-10.0 \
         nodejs \
     && npm install -g \
+        @biomejs/biome \
         @github/copilot@prerelease \
         @openai/codex@alpha \
         @typescript/native-preview \

@@ -6,6 +6,9 @@ on:
       - main
     tags:
       - "v*.*.*"
+  schedule:
+    # 06:00 and 18:00 PST (UTC-8). GitHub cron uses UTC; no DST adjustment.
+    - cron: "0 2,14 * * *"
   workflow_dispatch:
 
 concurrency:
