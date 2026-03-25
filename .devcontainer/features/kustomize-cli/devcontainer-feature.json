@@ -1,0 +1,10 @@
+{
+  "id": "kustomize-cli",
+  "version": "1.0.0",
+  "name": "kustomize CLI",
+  "description": "Install kustomize.",
+  "documentationURL": "https://github.com/kubernetes-sigs/kustomize",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+  ]
+}

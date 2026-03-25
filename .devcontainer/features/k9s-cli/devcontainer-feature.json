@@ -1,0 +1,10 @@
+{
+  "id": "k9s-cli",
+  "version": "1.0.0",
+  "name": "k9s CLI",
+  "description": "Install k9s.",
+  "documentationURL": "https://k9scli.io/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+  ]
+}

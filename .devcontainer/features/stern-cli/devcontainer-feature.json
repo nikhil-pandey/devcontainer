@@ -1,0 +1,10 @@
+{
+  "id": "stern-cli",
+  "version": "1.0.0",
+  "name": "Stern CLI",
+  "description": "Install Stern.",
+  "documentationURL": "https://github.com/stern/stern",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+  ]
+}

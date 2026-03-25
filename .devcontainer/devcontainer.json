@@ -8,20 +8,60 @@
     "ghcr.io/devcontainers/features/python:1": {
       "version": "3.13"
     },
-    "ghcr.io/devcontainers-extra/features/uv:1": {},
+    "./features/uv": {},
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    },
+    "./features/biome-cli": {},
+    "./features/bun-cli": {},
+    "./features/codex-cli": {},
+    "./features/dotnet-sdks": {},
+    "./features/pnpm-cli": {},
+    "./features/typescript-native-preview": {},
+    "./features/wrangler-cli": {},
+    "ghcr.io/devcontainers/features/azure-cli:1": {
+      "version": "latest"
+    },
     "ghcr.io/devcontainers/features/github-cli:1": {
       "version": "latest"
     },
+    "ghcr.io/devcontainers/features/copilot-cli:1": {
+      "version": "prerelease"
+    },
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
     "ghcr.io/devcontainers/features/docker-in-docker:2": {
       "version": "latest",
       "moby": true,
       "dockerDashComposeVersion": "v2"
     },
+    "ghcr.io/tailscale/codespace/tailscale": {
+      "version": "latest"
+    },
+    "./features/aspire-cli": {},
+    "./features/entire-cli": {},
+    "./features/gh-aw-cli": {},
     "ghcr.io/devcontainers/features/go:1": {
       "version": "latest"
     },
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+      "version": "latest",
+      "kubectl": "latest",
+      "helm": "latest",
+      "minikube": "none"
+    },
+    "./features/k9s-cli": {},
+    "./features/kubelogin-cli": {},
+    "./features/kubectx-kubens": {},
+    "./features/kustomize-cli": {},
+    "./features/stern-cli": {},
     "ghcr.io/devcontainers/features/rust:1": {
       "version": "latest"
+    },
+    "./features/cargo-zigbuild": {},
+    "./features/starship-cli": {},
+    "ghcr.io/devcontainers/features/terraform:1": {
+      "version": "latest",
+      "tflint": "latest"
     }
   },
   "remoteUser": "vscode",
@@ -65,29 +105,32 @@
   ],
   "containerEnv": {
     "PIP_DISABLE_PIP_VERSION_CHECK": "1",
-    "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
-    "DOTNET_NOLOGO": "1"
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "0",
+    "DISABLE_TELEMETRY": "1"
   },
-  "postCreateCommand": "bash .devcontainer/post-create.sh",
   "customizations": {
     "vscode": {
       "extensions": [
+        "DavidAnson.vscode-markdownlint",
+        "redhat.vscode-yaml",
+
         "astral-sh.ty",
-        "biomejs.biome",
         "charliermarsh.ruff",
-        "dbaeumer.vscode-eslint",
-        "golang.go",
-        "github.copilot",
-        "github.copilot-chat",
+        "ms-toolsai.jupyter",
+
+        "biomejs.biome",
+        "ms-vscode.typescript-native-preview",
+        "ms-vscode.vscode-typescript-next",
+
         "ms-dotnettools.csdevkit",
         "ms-dotnettools.csharp",
+
         "ms-azuretools.vscode-docker",
-        "ms-python.python",
-        "ms-toolsai.jupyter",
-        "ms-vscode.typescript-native-preview",
-        "rust-lang.rust-analyzer",
-        "tamasfe.even-better-toml",
-        "vadimcn.vscode-lldb"
+        "ms-kubernetes-tools.vscode-kubernetes-tools",
+
+        "github.copilot",
+        "github.copilot-chat",
+        "github.vscode-github-actions"
       ]
     }
   }

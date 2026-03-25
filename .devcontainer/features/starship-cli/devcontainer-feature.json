@@ -1,0 +1,10 @@
+{
+  "id": "starship-cli",
+  "version": "1.0.0",
+  "name": "Starship CLI",
+  "description": "Install Starship.",
+  "documentationURL": "https://starship.rs/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}

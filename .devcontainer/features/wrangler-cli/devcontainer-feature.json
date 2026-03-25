@@ -1,0 +1,10 @@
+{
+  "id": "wrangler-cli",
+  "version": "1.0.0",
+  "name": "Wrangler CLI",
+  "description": "Install Cloudflare Wrangler.",
+  "documentationURL": "https://developers.cloudflare.com/workers/wrangler/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

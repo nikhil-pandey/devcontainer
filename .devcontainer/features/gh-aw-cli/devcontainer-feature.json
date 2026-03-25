@@ -1,0 +1,11 @@
+{
+  "id": "gh-aw-cli",
+  "version": "1.0.0",
+  "name": "gh-aw CLI",
+  "description": "Install the gh-aw GitHub CLI extension.",
+  "documentationURL": "https://github.github.com/gh-aw/setup/quick-start/",
+  "licenseURL": "https://github.com/github/gh-aw/blob/main/LICENSE",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/github-cli"
+  ]
+}

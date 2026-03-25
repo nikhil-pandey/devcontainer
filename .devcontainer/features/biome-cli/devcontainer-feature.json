@@ -1,0 +1,10 @@
+{
+  "id": "biome-cli",
+  "version": "1.0.0",
+  "name": "Biome CLI",
+  "description": "Install the Biome CLI.",
+  "documentationURL": "https://biomejs.dev/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

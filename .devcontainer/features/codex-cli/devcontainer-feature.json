@@ -1,0 +1,10 @@
+{
+  "id": "codex-cli",
+  "version": "1.0.0",
+  "name": "Codex CLI",
+  "description": "Install the OpenAI Codex CLI.",
+  "documentationURL": "https://github.com/openai/codex",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pnpm-cli",
+  "version": "1.0.0",
+  "name": "pnpm CLI",
+  "description": "Install pnpm.",
+  "documentationURL": "https://pnpm.io/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

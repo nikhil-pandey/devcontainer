@@ -1,0 +1,10 @@
+{
+  "id": "bun-cli",
+  "version": "1.0.0",
+  "name": "Bun CLI",
+  "description": "Install Bun.",
+  "documentationURL": "https://bun.sh/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

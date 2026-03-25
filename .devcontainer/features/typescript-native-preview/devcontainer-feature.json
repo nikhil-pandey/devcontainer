@@ -1,0 +1,10 @@
+{
+  "id": "typescript-native-preview",
+  "version": "1.0.0",
+  "name": "TypeScript Native Preview",
+  "description": "Install the TypeScript native preview CLI.",
+  "documentationURL": "https://www.npmjs.com/package/@typescript/native-preview",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/node"
+  ]
+}

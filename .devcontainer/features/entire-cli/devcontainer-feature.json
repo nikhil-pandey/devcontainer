@@ -1,0 +1,13 @@
+{
+  "id": "entire-cli",
+  "version": "1.0.0",
+  "name": "Entire CLI",
+  "description": "Install the Entire CLI.",
+  "documentationURL": "https://entire.io/",
+  "containerEnv": {
+    "ENTIRE_TELEMETRY": "false"
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "kubectx-kubens",
+  "version": "1.0.0",
+  "name": "kubectx and kubens",
+  "description": "Install kubectx and kubens.",
+  "documentationURL": "https://github.com/ahmetb/kubectx",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+  ]
+}

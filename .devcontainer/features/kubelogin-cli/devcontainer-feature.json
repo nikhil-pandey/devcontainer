@@ -1,0 +1,12 @@
+{
+  "id": "kubelogin-cli",
+  "version": "1.0.0",
+  "name": "kubelogin CLI",
+  "description": "Install kubelogin.",
+  "documentationURL": "https://github.com/Azure/kubelogin",
+  "licenseURL": "https://github.com/Azure/kubelogin/blob/main/LICENSE",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/azure-cli",
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube"
+  ]
+}

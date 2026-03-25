@@ -1,0 +1,10 @@
+{
+  "id": "uv",
+  "version": "1.0.0",
+  "name": "uv",
+  "description": "Install uv.",
+  "documentationURL": "https://docs.astral.sh/uv/",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/python"
+  ]
+}

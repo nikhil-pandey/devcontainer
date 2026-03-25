@@ -1,0 +1,13 @@
+{
+  "id": "aspire-cli",
+  "version": "1.0.0",
+  "name": "Aspire CLI",
+  "description": "Install the .NET Aspire CLI.",
+  "documentationURL": "https://aspire.dev/",
+  "containerEnv": {
+    "ASPIRE_CLI_TELEMETRY_OPTOUT": "true"
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}

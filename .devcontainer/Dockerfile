@@ -1,10 +1,6 @@
 FROM mcr.microsoft.com/devcontainers/base:ubuntu-24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
-ENV ASPIRE_CLI_TELEMETRY_OPTOUT=true
-ENV CLAUDE_CODE_ENABLE_TELEMETRY=1
-ENV DISABLE_TELEMETRY=1
-ENV ENTIRE_TELEMETRY=false
 
 LABEL org.opencontainers.image.title="devcontainer" \
       org.opencontainers.image.description="All-in-one devcontainer image" \
@@ -15,41 +11,38 @@ LABEL org.opencontainers.image.title="devcontainer" \
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
+        acl \
         apt-transport-https \
+        bat \
+        build-essential \
         ca-certificates \
+        cmake \
         curl \
+        direnv \
+        fd-find \
+        fzf \
         gpg \
+        git-delta \
+        hyperfine \
         jq \
         libc6 \
         libgcc-s1 \
         libgssapi-krb5-2 \
         libicu74 \
         libssl3t64 \
+        libssl-dev \
         libstdc++6 \
         lsb-release \
-        software-properties-common \
+        ninja-build \
+        pass \
+        pkg-config \
+        protobuf-compiler \
+        ripgrep \
+        sqlite3 \
         tzdata \
+        unzip \
         zlib1g \
-    && add-apt-repository -y ppa:dotnet/backports \
-    && curl -fsSL https://deb.nodesource.com/setup_current.x | bash - \
-    && apt-get update \
-    && apt-get install -y --no-install-recommends \
-        dotnet-sdk-8.0 \
-        dotnet-sdk-9.0 \
-        dotnet-sdk-10.0 \
-        nodejs \
-    && npm install -g \
-        @biomejs/biome \
-        @github/copilot@prerelease \
-        @openai/codex@alpha \
-        @typescript/native-preview \
-        bun \
-        pnpm \
-        wrangler \
-    && curl -sSL https://aspire.dev/install.sh | bash -s -- --install-path /usr/local/bin --skip-path \
-    && su - vscode -c 'curl -fsSL https://claude.ai/install.sh | bash' \
-    && ln -sf /home/vscode/.local/bin/claude /usr/local/bin/claude \
-    && curl -fsSL https://entire.io/install.sh | bash \
-    && install -m 0755 /root/.local/bin/entire /usr/local/bin/entire \
-    && npm cache clean --force \
+        zoxide \
+    && ln -sf /usr/bin/batcat /usr/local/bin/bat \
+    && ln -sf /usr/bin/fdfind /usr/local/bin/fd \
     && rm -rf /var/lib/apt/lists/*
