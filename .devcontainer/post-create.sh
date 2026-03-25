@@ -11,6 +11,9 @@ bun --version
 pnpm --version
 tsgo --version
 wrangler --version
+aspire --version || true
+claude --version || true
+entire version || true
 copilot --version || true
 codex --version || true
 go version
